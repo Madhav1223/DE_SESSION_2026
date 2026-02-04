@@ -30,7 +30,6 @@ def my_dag():
          task_id='task_a',
          python_callable=_task_a
      )
-    task_a()
 
 my_dag()
     
