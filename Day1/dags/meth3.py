@@ -1,0 +1,46 @@
+""""
+Classic DAG as Variable Method (Old Style)
+"""
+
+from airflow import DAG
+from airflow.operators.python import PythonOperator
+from pendulum import datetime
+
+default_args = {
+    'owner': 'airflow',
+    'start_date': datetime(2026, 1, 1),
+    'retries': 1,
+    'retry_delay': 300,
+}
+
+
+def _task_a():
+    print("Task A completed")
+
+def _task_B():
+    print("Task B completed")
+
+
+dag = DAG(
+    dag_id='dag_usage_method_c',
+    default_args=default_args,
+    schedule='@daily',
+    tags=['example','setup'],
+    catchup=False
+)
+
+task_a = PythonOperator(
+    task_id='task_a',
+    python_callable=_task_a,
+    dag=dag
+)
+
+task_b = PythonOperator(
+    task_id='task_b',
+    python_callable=_task_B,
+    dag=dag
+)
+
+task_a >> task_b
+
+
