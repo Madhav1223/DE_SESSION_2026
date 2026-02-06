@@ -19,6 +19,9 @@ def _task_a():
     print("Task A completed")
 
 
+def _task_b():
+    print("Task B completed")
+
 @dag(dag_id='dag_usage_method',
      default_args=default_args,
      schedule='@daily',
@@ -30,6 +33,11 @@ def my_dag():
          task_id='task_a',
          python_callable=_task_a
      )
+    task_b = PythonOperator(
+         task_id='task_b',
+         python_callable=_task_b
+     )
+    task_a >> task_b
 
 my_dag()
     
