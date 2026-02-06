@@ -5,8 +5,9 @@ Simple Program to demonstrate TaskFlow API in Airflow
 from airflow import DAG
 from airflow.decorators import task,dag
 from pendulum import datetime
-from airflow.operators.python import PythonOperator
-
+from airflow.providers.standard.operators.python import PythonOperator
+from airflow.providers.common.sql.operators.sql import SQLExecuteQueryOperator
+from airflow.providers.standard.operators.bash import BashOperator
 default_args = {
     'owner': 'airflow',
     'start_date': datetime(2026, 1, 1),
@@ -37,7 +38,22 @@ with DAG(dag_id='dag_usage_method_b',
         task_id='task_b',
         python_callable=_task_B
     )
-    task_a >> task_b
+
+    task_c = SQLExecuteQueryOperator(
+        task_id='check_database',
+        conn_id='my_postgres_conn',
+        sql="""
+        SELECT current_database() as database, 
+               current_schema() as schema,
+               current_user as user;
+        """
+    )
+
+    task_d = BashOperator(
+        task_id='task_d',
+        bash_command='echo "All tasks are done!"'
+    )
+    task_a >> task_b >>  task_c >> task_d
 
 
     
