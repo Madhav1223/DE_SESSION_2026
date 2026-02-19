@@ -1,0 +1,31 @@
+OrderNumber,CustomerName,CustomerEmail,CustomerRegion,ProductName,Category,Supplier,Date,Quantity,UnitPrice,TotalSales
+1031,Alice Johnson,alice.new@outlook.com,North,Wireless Mouse,Electronics,Logitech,20240215,1,25.50,26
+1032,Bob Smith,bob.s@testmail.com,West,Office Chair,Furniture,IKEA,20240216,1,125.00,125
+1033,Charlie Davis,charlie.d@provider.net,East,Coffee Mug,Kitchen,Target,20240216,2,8.00,16
+1034,Diana Prince,diana.p@example.com,West,Yoga Mat,Sports & Fitness,Lululemon,20240217,1,45.00,45
+1035,Edward Norton,ed.norton@movies.com,North,Bluetooth Speaker,Electronics,JBL,20240218,1,89.99,90
+1036,Fiona Gallagher,fiona.g@shameless.org,South,Running Shoes,Apparel,Nike,20240219,1,110.00,110
+1037,George Miller,george.m@direct.com,North,Desk Lamp,Furniture,Amazon Basics,20240220,1,15.75,16
+1038,Hannah Abbott,hannah.abbott@ministry.gov,West,Hard Drive 1TB,Electronics,Seagate,20240221,1,55.00,55
+1039,Ian Wright,ian.w@football.uk,North,Water Bottle,Fitness,HydroFlask,20240222,1,30.00,30
+1040,Jack Sparrow,jack.s@pearl.com,South,Compass,Outdoor,North Star,20240223,2,12.50,25
+1041,Tony Stark,tony@starkintl.com,West,Arc Reactor,Tech,Stark Ind,20240224,1,999.00,999
+1042,Steve Rogers,cap@avengers.org,East,Shield,Defense,Wakanda,20240224,1,500.00,500
+1043,Mia Wallace,mia.w@pulp.com,North,Milkshake Blender,Home Appliances,Ninja,20240226,1,75.00,75
+1044,Noah Centineo,noah.c@actors.com,South,Beanie,Apparel,Carhartt,20240227,1,18.00,18
+1045,Olivia Pope,olivia.p@dc.gov,East,Wine Glass Set,Kitchen,Libbey,20240228,3,40.00,120
+1046,Peter Parker,spidey@dailybugle.com,West,Digital Camera,Electronics,Sony,20240228,1,650.00,650
+1047,Quinn Fabray,quinn.f@glee.edu,South,Notebook,Stationery,Moleskine,20240301,2,12.00,24
+1048,Riley Reid,riley.r@example.net,South,Backpack,Travel,North Face,20240301,1,95.00,95
+1049,Sam Winchester,sam.w@hunters.org,East,Flashlight,Outdoor,Maglite,20240302,1,22.00,22
+1050,Tina Fey,tina.f@nbc.com,West,Sketchbook,Art Supplies,Strathmore,20240302,2,15.00,30
+1051,Bruce Banner,hulk@avengers.org,North,Gamma Lab Kit,Science,Stark Ind,20240303,1,450.00,450
+1052,Victor Von Doom,victor.d@latveria.gov,South,Steel Ruler,Stationery,Staedtler,20240304,5,5.00,25
+1053,Wanda Maximoff,wanda.m@westview.com,East,Toaster,Kitchen,Breville,20240305,1,120.00,120
+1054,Xander Harris,xander.h@sunnydale.edu,West,Tool Kit,Hardware,Dewalt,20240306,1,85.00,85
+1055,Yara Greyjoy,yara.g@ironisles.com,North,Rain Coat,Apparel,Patagonia,20240307,1,150.00,150
+1056,Zane Lowe,zane.l@music.com,South,Headphones,Electronics,Beats,20240308,1,299.00,299
+1057,Arthur Dent,arthur.d@galaxy.org,East,Towel,Travel,Earthly Goods,20240309,2,10.00,20
+1058,Bruce Wayne,bruce.w@waynecorp.com,West,Tactical Boots,Apparel,5.11 Tactical,20240310,1,180.00,180
+1059,Clark Kent,clark.k@metropolis.com,North,Glasses,Apparel,Warby Parker,20240311,1,95.00,95
+1060,Natasha Romanoff,nat@shield.gov,East,Black Widow Suit,Apparel,SHIELD,20240312,1,800.00,800
