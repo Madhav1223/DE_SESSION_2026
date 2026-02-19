@@ -35,7 +35,7 @@ For the Day 2 modules, you must configure your local Python environment:
 2. Install the required dependencies: `pip install -r requirements.txt`.
 3. **Security & Configuration:**
 
-- Create a `config.ini` file in the root directory.
+- Create a `config.ini` file in the root directory of Day 2.
 - Follow the structure provided in `sample.config.ini` using your specific Snowflake credentials.
 - **Important:** Ensure `config.ini` is added to your `.gitignore` to prevent sensitive credentials from being committed to version control.
 
@@ -52,3 +52,4 @@ For the Day 2 modules, you must configure your local Python environment:
 ---
 
 ## Thank You
+
