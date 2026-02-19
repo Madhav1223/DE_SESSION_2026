@@ -11,13 +11,12 @@ from airflow.providers.standard.operators.bash import BashOperator
 from airflow.operators.empty import EmptyOperator
 from airflow.utils.trigger_rule import TriggerRule
 from airflow.models import Variable
-import random
 default_args = {
     'owner': 'airflow',
     'start_date': datetime(2026, 1, 1),
     'retries': 1,
     'retry_delay': 300,
-    'email': ['udeveloper572@gmail.com','mpplis58@gmail.com'],
+    'email': ['hi@example.com'],
     'email_on_failure': True,
     'email_on_retry': True,
 }
