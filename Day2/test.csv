@@ -1,0 +1,31 @@
+OrderNumber,CustomerName,CustomerEmail,CustomerRegion,ProductName,Category,Supplier,Date,Quantity,UnitPrice,TotalSales
+1001,Alice Johnson,alice.j@example.com,North,Wireless Mouse,Electronics,Logitech,20240115,2,25.50,51
+1002,Bob Smith,bob.s@testmail.com,South,Office Chair,Furniture,IKEA,20240116,1,120.00,120
+1003,Charlie Davis,charlie.d@provider.net,East,Coffee Mug,Kitchen,Target,20240116,4,8.00,32
+1004,Diana Prince,diana.p@example.com,West,Yoga Mat,Fitness,Lululemon,20240117,1,45.00,45
+1005,Edward Norton,ed.norton@movies.com,North,Bluetooth Speaker,Electronics,JBL,20240118,1,89.99,90
+1006,Fiona Gallagher,fiona.g@shameless.org,South,Running Shoes,Apparel,Nike,20240119,1,110.00,110
+1007,George Miller,george.m@direct.com,East,Desk Lamp,Furniture,Amazon Basics,20240120,2,15.75,31
+1008,Hannah Abbott,hannah.a@hogwarts.edu,West,Hard Drive 1TB,Electronics,Seagate,20240121,1,55.00,55
+1009,Ian Wright,ian.w@football.uk,North,Water Bottle,Fitness,HydroFlask,20240122,3,30.00,90
+1010,Jack Sparrow,jack.s@pearl.com,South,Compass,Outdoor,North Star,20240123,1,12.50,12
+1011,Kelly Clarkson,kelly.c@sing.net,East,Microphone,Electronics,Shure,20240124,1,199.00,199
+1012,Liam Neeson,liam.n@taken.com,West,Leather Belt,Apparel,Gucci,20240125,1,250.00,250
+1013,Mia Wallace,mia.w@pulp.com,North,Milkshake Blender,Kitchen,Ninja,20240126,1,75.00,75
+1014,Noah Centineo,noah.c@actors.com,South,Beanie,Apparel,Carhartt,20240127,2,18.00,36
+1015,Olivia Pope,olivia.p@gladiators.com,East,Wine Glass Set,Kitchen,Libbey,20240128,1,40.00,40
+1016,Peter Parker,peter.p@dailybugle.com,West,Digital Camera,Electronics,Sony,20240129,1,650.00,650
+1017,Quinn Fabray,quinn.f@glee.edu,North,Notebook,Stationery,Moleskine,20240130,5,12.00,60
+1018,Riley Reid,riley.r@example.net,South,Backpack,Travel,North Face,20240131,1,95.00,95
+1019,Sam Winchester,sam.w@hunters.org,East,Flashlight,Outdoor,Maglite,20240201,2,22.00,44
+1020,Tina Fey,tina.f@30rock.com,West,Sketchbook,Stationery,Strathmore,20240202,1,15.00,15
+1021,Ursula Maine,ursula.m@sea.com,North,Tablecloth,Kitchen,HomeGoods,20240203,1,20.00,20
+1022,Victor Von Doom,victor.d@latveria.gov,South,Steel Ruler,Stationery,Staedtler,20240204,10,5.00,50
+1023,Wanda Maximoff,wanda.m@westview.com,East,Toaster,Kitchen,Breville,20240205,1,120.00,120
+1024,Xander Harris,xander.h@sunnydale.edu,West,Tool Kit,Hardware,Dewalt,20240206,1,85.00,85
+1025,Yara Greyjoy,yara.g@ironisles.com,North,Rain Coat,Apparel,Patagonia,20240207,1,150.00,150
+1026,Zane Lowe,zane.l@music.com,South,Headphones,Electronics,Beats,20240208,1,299.00,299
+1027,Arthur Dent,arthur.d@galaxy.org,East,Towel,Travel,Earthly Goods,20240209,1,10.00,10
+1028,Bruce Wayne,bruce.w@waynecorp.com,West,Tactical Boots,Apparel,5.11 Tactical,20240210,1,180.00,180
+1029,Clark Kent,clark.k@metropolis.com,North,Glasses,Apparel,Warby Parker,20240211,1,95.00,95
+1030,Daisy Johnson,daisy.j@shield.gov,South,Laptop Stand,Electronics,Rain Design,20240212,1,49.99,50
