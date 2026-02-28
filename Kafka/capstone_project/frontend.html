@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Product Click Stream</title>
+</head>
+<body>
+  <h2>Products</h2>
+
+  <button onclick="sendClick('Samsung')">Samsung</button>
+  <button onclick="sendClick('Bread')">Bread</button>
+  <button onclick="sendClick('Water Bottle')">Water Bottle</button>
+
+  <script>
+    async function sendClick(product) {
+      await fetch("http://localhost:8000/click", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          product: product,
+          user_id: "user_123",
+          timestamp: new Date().toISOString()
+        })
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+CREATE TABLE clickstream (
+    id BIGSERIAL PRIMARY KEY,
+    product TEXT NOT NULL,
+    user_id TEXT NOT NULL,
+    timestamp TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

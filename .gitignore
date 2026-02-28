@@ -212,3 +212,6 @@ __marimo__/
 
 
 config.ini
+
+Kafka/.venv
+Kafka/pgdata
